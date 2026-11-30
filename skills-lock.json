@@ -7,6 +7,13 @@
       "sourceType": "github",
       "skillPath": "skills/engineering/react-compiler/SKILL.md",
       "computedHash": "fda2ffd5a3de13f8af3a3787f619cca6a6a755d9e3cf918ad37dd7b16f239fb3"
+    },
+    "tanstack-router": {
+      "source": "tanstack-skills/tanstack-skills",
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "sourceType": "github",
+      "skillPath": "plugins/tanstack-router/skills/tanstack-router/SKILL.md",
+      "computedHash": "0dc04f63713e7f4eb62add3aa2188abc5c5e2652b246e3e839197fa27a196dbb"
     }
   }
 }

@@ -6,6 +6,8 @@
     "dev": "vite dev",
     "build": "vite build && tsc",
     "serve": "vite preview",
+    "deploy": "vite build && tsc && wrangler deploy",
+    "cf-typegen": "wrangler types",
     "format": "biome format --write",
     "lint": "biome lint --write",
     "check": "biome check --write"
@@ -36,6 +38,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
+    "@cloudflare/vite-plugin": "^1.70.2",
     "@types/node": "^22.20.7",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
@@ -43,6 +46,7 @@
     "babel-plugin-react-compiler": "19.0.0-beta-ebf51a3-20250411",
     "jsdom": "^27.4.0",
     "typescript": "^5.9.3",
-    "vite": "^7.3.8"
+    "vite": "^7.3.8",
+    "wrangler": "^4.169.1"
   }
 }

@@ -11,3 +11,4 @@ count.txt
 
 .agents/
 .opencode/
+worker-configuration.d.ts
