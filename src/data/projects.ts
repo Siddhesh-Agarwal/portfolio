@@ -1,5 +1,6 @@
 import type { Project } from "@/types";
 
+// Tag order: language → framework → service → host → domain
 export const projectsOrTools: Project[] = [
   {
     name: "words",
@@ -11,7 +12,7 @@ export const projectsOrTools: Project[] = [
       },
       { name: "Live", url: "https://words.siddhesh.cc/" },
     ],
-    tags: ["TypeScript", "React.js", "Tanstack"],
+    tags: ["TypeScript", "React.js", "TanStack"],
     date: { year: 2026, month: 11 },
   },
   {
@@ -24,7 +25,7 @@ export const projectsOrTools: Project[] = [
       },
       { name: "PyPI", url: "https://pypi.org/project/flakynet" },
     ],
-    tags: ["Python", "PyPI"],
+    tags: ["Python"],
     date: { year: 2026, month: 10 },
   },
   {
@@ -37,7 +38,7 @@ export const projectsOrTools: Project[] = [
       },
       { name: "Live", url: "https://totp.siddhesh.cc/" },
     ],
-    tags: ["TypeScript", "React.js", "Web Crypto API"],
+    tags: ["TypeScript", "React.js"],
     date: { year: 2026, month: 10 },
   },
   {
@@ -63,7 +64,7 @@ export const projectsOrTools: Project[] = [
       },
       { name: "PyPI", url: "https://pypi.org/project/tradingview-news-feed" },
     ],
-    tags: ["Python", "PyPI"],
+    tags: ["Python"],
     date: { year: 2026, month: 6 },
   },
   {
@@ -76,7 +77,7 @@ export const projectsOrTools: Project[] = [
       },
       { name: "PyPI", url: "https://pypi.org/project/ibkr-sdk" },
     ],
-    tags: ["Python", "PyPI"],
+    tags: ["Python"],
     date: { year: 2026, month: 5 },
   },
   {
@@ -89,7 +90,7 @@ export const projectsOrTools: Project[] = [
       },
       { name: "Live", url: "https://pdfkit.siddhesh.cc/" },
     ],
-    tags: ["TypeScript", "React.js", "Tanstack"],
+    tags: ["TypeScript", "React.js", "TanStack"],
     date: { year: 2026, month: 4 },
   },
   {
@@ -115,7 +116,7 @@ export const projectsOrTools: Project[] = [
       },
       { name: "Live", url: "https://ui.siddhesh.cc/" },
     ],
-    tags: ["React.js", "TypeScript", "Next.js", "shadcn-ui"],
+    tags: ["TypeScript", "React.js", "Next.js", "shadcn/ui"],
     date: { year: 2025, month: 7 },
   },
   {
@@ -128,7 +129,7 @@ export const projectsOrTools: Project[] = [
       },
       { name: "Live", url: "https://llmprice.siddhesh.cc/" },
     ],
-    tags: ["React.js", "TypeScript", "Next.js"],
+    tags: ["TypeScript", "React.js", "Next.js"],
     date: { year: 2024, month: 12 },
   },
   {
@@ -157,21 +158,21 @@ export const projectsOrTools: Project[] = [
       },
       { name: "Live", url: "https://straindb.streamlit.app/" },
     ],
-    tags: ["Python", "Streamlit", "Langchain"],
+    tags: ["Python", "Streamlit", "LangChain"],
     date: { year: 2024, month: 3 },
   },
   {
     name: "Uploadid",
     desc: "Uploadid is a web application that helps colleges and universities keep track of their Faculty participation and achievements through an easy-to-understand Web User Interface.",
     links: [{ name: "GitHub", url: "https://github.com/Siddhesh-Agarwal/uploadid" }],
-    tags: ["Next.js", "TypeScript", "shadcn-ui", "Supabase"],
+    tags: ["TypeScript", "Next.js", "shadcn/ui", "Supabase"],
     date: { year: 2024, month: 2 },
   },
   {
     name: "Newsful",
     desc: "Advanced Fake News Detection System built for the Kavach Cybersecurity Hackathon 2023",
     links: [{ name: "GitHub", url: "https://github.com/centille/Newsful/" }],
-    tags: ["Python", "FastAPI", "OpenAI", "AI Agents", "MongoDB"],
+    tags: ["Python", "FastAPI", "OpenAI", "AI Agents"],
     date: { year: 2023, month: 7 },
   },
   {
@@ -228,7 +229,7 @@ export const projectsOrTools: Project[] = [
       { name: "GitHub", url: "https://github.com/Siddhesh-Agarwal/Cryptmoji/" },
       { name: "PyPI", url: "https://pypi.org/project/cryptmoji/" },
     ],
-    tags: ["Python", "PyPI", "Crytography"],
+    tags: ["Python", "Cryptography"],
     date: { year: 2022, month: 9 },
   },
   {
@@ -250,7 +251,7 @@ export const projectsOrTools: Project[] = [
       { name: "GitHub", url: "https://github.com/BrainStormYourWayIn/sierra/" },
       { name: "PyPI", url: "https://pypi.org/project/sierra/" },
     ],
-    tags: ["Python", "PyPI", "HTML", "CSS", "JavaScript"],
+    tags: ["Python", "HTML", "CSS", "JavaScript"],
     date: { year: 2021, month: 6 },
   },
   {
@@ -260,7 +261,7 @@ export const projectsOrTools: Project[] = [
       { name: "GitHub", url: "https://github.com/Siddhesh-Agarwal/matmath/" },
       { name: "PyPI", url: "https://pypi.org/project/matmath/" },
     ],
-    tags: ["Python", "C", "CPython", "PyPI"],
+    tags: ["Python", "C", "CPython"],
     date: { year: 2021, month: 6 },
   },
   {
@@ -272,14 +273,14 @@ export const projectsOrTools: Project[] = [
         url: "https://github.com/Siddhesh-Agarwal/lab-management-system",
       },
     ],
-    tags: ["PHP", "Laravel", "Blade", "Python", "Streamlit"],
+    tags: ["PHP", "Python", "Laravel", "Blade", "Streamlit"],
     date: { year: 2023, month: 3 },
   },
   {
     name: "envctl",
     desc: "A CLI tool to manage variables/secrets. Stores the secrets with AES encryption. Made in golang and cobra.",
     links: [{ name: "GitHub", url: "https://github.com/Siddhesh-Agarwal/envctl" }],
-    tags: ["Golang", "CLI", "Cobra"],
+    tags: ["Go", "Cobra", "CLI"],
     date: { year: 2025, month: 2 },
   },
   {
@@ -289,7 +290,7 @@ export const projectsOrTools: Project[] = [
       { name: "GitHub", url: "https://github.com/Siddhesh-Agarwal/ChatSKCET" },
       { name: "Live", url: "https://chatskcet.pages.dev/" },
     ],
-    tags: ["TypeScript", "GenAI", "Chatbot"],
+    tags: ["TypeScript", "Gen AI", "Chatbot"],
     date: { year: 2025, month: 5 },
   },
   {
@@ -299,7 +300,7 @@ export const projectsOrTools: Project[] = [
       { name: "GitHub", url: "https://github.com/Siddhesh-Agarwal/Mandala-AI/" },
       { name: "Live", url: "https://mandala.siddhesh.cc/" },
     ],
-    tags: ["TypeScript", "React.js", "Tanstack", "Cloudflare"],
+    tags: ["TypeScript", "React.js", "TanStack", "Cloudflare"],
     date: { year: 2025, month: 9 },
   },
   {
