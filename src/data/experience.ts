@@ -109,7 +109,10 @@ export const experienceDetails: ExperienceDetail[] = [
     position: "Software Developer I",
     location: "Bengaluru, India",
     desc: [
-      "Building backend services and web features using Django, Vue.js, PostgreSQL and Redis focusing on scalable application development with Docker.",
+      "Built the US RIA platform end-to-end, now serving 18 onboarded clients, covering client onboarding (risk profiling, suitability assessments, advisory agreement e-signatures), IBKR brokerage account creation and funding, portfolio reporting, and trade execution with retry, idempotency and reconciliation workflows.",
+      "Migrated fund operations (additions, withdrawals and portfolio rebalancing) from the IBKR Trader Workstation (TWS) API, backed by a CPython extension, to the IBKR Web API in Python, eliminating the dependency on a running desktop trading terminal.",
+      "Designed and developed two reusable Python packages for portfolio statistics and trade generation, shared across the India and US RIA applications: portfolio-stats, portfolio-actions. Implemented financial statistics using exact decimal arithmetic to avoid binary floating-point precision errors.",
+      "Replaced a Zerodha-specific integration with a broker abstraction layer and integrated AliceBlue as a second broker without modifying existing Zerodha workflows.",
     ],
   },
 ];
