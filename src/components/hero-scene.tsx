@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from "react";
 
 import heroSvg from "@/assets/hero.svg?raw";
 
-const INITIAL_SERVERS = [true, true, false, true, false, false, true];
+const SERVER_COUNT = 4;
+const INITIAL_SERVERS = [true, true, false, true];
 const BASE_POWER = 120;
 const SERVER_POWER = 82;
 const BASE_TEMP = 24;
@@ -19,7 +20,7 @@ export default function HeroScene() {
   const serversRef = useRef<boolean[]>(INITIAL_SERVERS);
   const [powered, setPowered] = useState(true);
   const [servers, setServers] = useState<boolean[]>(INITIAL_SERVERS);
-  const [announce, setAnnounce] = useState("Desk computer is on. Four of seven servers are running.");
+  const [announce, setAnnounce] = useState("Desk computer is on. Three of four servers are running.");
 
   const running = servers.filter(Boolean).length;
   const watts = BASE_POWER + running * SERVER_POWER;
@@ -77,7 +78,7 @@ export default function HeroScene() {
       const next = !poweredRef.current;
       poweredRef.current = next;
       setPowered(next);
-      setAnnounce(next ? "Desk computer on." : "Desk computer off. Press 1 to 7 to work with the servers.");
+      setAnnounce(next ? "Desk computer on." : `Desk computer off. Press 1 to ${SERVER_COUNT} to work with the servers.`);
     };
 
     const toggleServer = (index: number) => {
@@ -92,7 +93,7 @@ export default function HeroScene() {
       const nextWatts = BASE_POWER + onlineCount * SERVER_POWER;
       const nextCelsius = Math.round(BASE_TEMP + onlineCount * SERVER_TEMP);
       setAnnounce(
-        `${name} ${wasOnline ? "off" : "on"}. ${onlineCount} of seven servers running. ${nextWatts} watts, ${nextCelsius} degrees.`,
+        `${name} ${wasOnline ? "off" : "on"}. ${onlineCount} of ${SERVER_COUNT} servers running. ${nextWatts} watts, ${nextCelsius} degrees.`,
       );
     };
 
@@ -133,10 +134,11 @@ export default function HeroScene() {
         return;
       }
 
-      if (/^[1-7]$/.test(event.key)) {
+      const serverNumber = Number(event.key);
+      if (serverNumber >= 1 && serverNumber <= SERVER_COUNT) {
         event.preventDefault();
         if (!event.repeat) {
-          toggleServer(Number(event.key) - 1);
+          toggleServer(serverNumber - 1);
           flashNumberKey(event.key);
         }
       }
@@ -201,7 +203,7 @@ export default function HeroScene() {
     if (tempValue) tempValue.textContent = `${celsius} C`;
 
     const serverCount = svg.querySelector("#hero-server-count");
-    if (serverCount) serverCount.textContent = `${running} / 7 up`;
+    if (serverCount) serverCount.textContent = `${running} / ${SERVER_COUNT} up`;
   }, [servers, running, watts, celsius]);
 
   return (
@@ -212,7 +214,7 @@ export default function HeroScene() {
       </output>
       <p className="sr-only">
         Interactive illustration. Click the monitor to power the computer on or off, click the keyboard keys for light
-        feedback, or press 1 through 7 to toggle the rack servers.
+        feedback, or press 1 through 4 to toggle the rack servers.
       </p>
     </div>
   );
